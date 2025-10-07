@@ -118,23 +118,5 @@ We welcome contributions! Please follow these steps:
 
 ---
 
-## 🌐 GitHub Pages Documentation
 
-GitHub Pages deployed from the `/docs` folder.
 
-To update:
-1. Add markdown notebooks or docs to `/docs`
-2. Commit & push changes
-3. GitHub will auto-deploy at:
-
-```
-https://github.com/djraju500/ai-task-manager
-```
-
----
-
-## 🤝 Contact
-
-Developed by [Rajesh Ghorpade](https://github.com/djraju500)
-
-📧 Email: rajesh.ghorpade500@gmail.com
